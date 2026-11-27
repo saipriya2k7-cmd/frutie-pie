@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/pocket-quality/static/css/main.0a3d7e50.css",
+    "main.js": "/pocket-quality/static/js/main.4d11d6d1.js",
+    "index.html": "/pocket-quality/index.html",
+    "main.0a3d7e50.css.map": "/pocket-quality/static/css/main.0a3d7e50.css.map",
+    "main.4d11d6d1.js.map": "/pocket-quality/static/js/main.4d11d6d1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0a3d7e50.css",
+    "static/js/main.4d11d6d1.js"
+  ]
+}
